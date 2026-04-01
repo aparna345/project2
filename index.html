@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            margin: 0;
+            padding: 0 16px;
+        }
+
+        /* NAVBAR */
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            position: sticky;
+            top: 0;
+            background-color: black;
+            z-index: 10;
+            padding: 8px 0;
+        }
+
+        a {
+            text-decoration: none;
+            padding: 8px;
+            color: white;
+        }
+
+        a:hover {
+            color: grey;
+        }
+
+        .sidebar {
+            display: flex;
+            gap: 15px;
+            margin-left: auto;
+        }
+
+        .sidebar a {
+            border: 1px solid grey;
+            border-radius: 5px;
+        }
+
+      
+
+       /* DROPDOWN */
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: #111;
+    min-width: 160px;
+    top: 100%;   /* places menu directly under button */
+    left: 0;
+    border-radius: 5px;
+}
+
+.dropdown-content a {
+    display: block;
+    padding: 10px;
+}
+
+.dropdown-content a:hover {
+    background-color: #333;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+        .dropdown-content a:hover {
+            background-color: #333;
+        }
+
+        .dropdown:hover .dropdown-content {
+            display: block;
+        }
+
+        /* BANNER */
+
+        .banner {
+            width: 100%;
+            position: relative;
+        }
+
+        .banner video {
+            width: 100%;
+            height: 700px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .banner::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(to top, black, transparent);
+        }
+
+        .main {
+            width: 100%;
+        }
+
+        /* SECTIONS */
+
+        #Shows,
+        #Movies,
+        #genres,
+        #New,
+        #Kids,
+        #english,
+        #hindi,
+        #telugu,
+        #korean {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        /* IMAGE ROW */
+
+        .img-row {
+            display: flex;
+            gap: 20px;
+            overflow-x: auto;
+            overflow-y: visible;
+            padding: 20px 10px;
+        }
+
+        .img-row::-webkit-scrollbar {
+            display: none;
+        }
+
+        /* POSTERS */
+
+        .img-row img {
+            height: 150px;
+            min-width: 0;
+            transition: transform 0.1s ease;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+
+        img:hover {
+            transform: scale(1.2);
+        }
+
+        .logo {
+            color: red;
+            font-size: 28px;
+            font-weight: bold;
+            margin-right: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <a class="logo">NETFLIX</a>
+
+        <a href="#Shows">Shows</a>
+        <a href="#Movies">Movies</a>
+        <a href="#genres">Genres</a>
+        <a href="#New">New &amp; Popular</a>
+        
+
+        <!-- DROPDOWN -->
+
+        <div class="dropdown">
+            <a>Browse by languages ▼</a>
+
+            <div class="dropdown-content">
+                <a href="#english">English</a>
+                <a href="#hindi">Hindi</a>
+                <a href="#korean">Korean</a>
+                <a href="#telugu">Telugu</a>
+            </div>
+        </div>
+
+        <div class="sidebar">
+            <a href="#Kids">Kids</a>
+        </div>
+
+    </div>
+
+    <div class="banner">
+        <video src="video.mov" poster="ht.jpg" autoplay muted loop></video>
+    </div>
+
+    <div class="main">
+
+        <div id="Shows">
+            <h2>Shows</h2>
+
+            <div class="img-row">
+                <img src="wednesday.png">
+                <img src="stranger.png">
+                <img src="runner.png">
+                <img src="smile.png">
+                <img src="good dr.png">
+            </div>
+        </div>
+
+        <div id="Movies">
+            <h2>Movies</h2>
+
+            <div class="img-row">
+                <img src="oh.png">
+                <img src="raju.png">
+                <img src="dhoom.png">
+                <img src="F3.png">
+                <img src="enola.png">
+            </div>
+        </div>
+
+        <div id="genres">
+            <h2>Genres</h2>
+
+            <div class="img-row">
+                <img src="suits.png">
+                <img src="la.png">
+                <img src="dhoom.png">
+                <img src="good dr.png">
+                <img src="you.png">
+            </div>
+        </div>
+
+        <div id="New">
+            <h2>New &amp; Popular</h2>
+
+            <div class="img-row">
+                <img src="F3.png">
+                <img src="queen.png">
+                <img src="soty.png">
+                <img src="star.png">
+                <img src="raju.png">
+            </div>
+        </div>
+         
+        <div id="Kids">
+            <h2>Kids</h2>
+
+            <div class="img-row">
+                <img src="minions.jpg">
+                <img src="kungfu.jpg">
+                <img src="frozen.jpeg">
+                <img src="toy.webp">
+                <img src="kungfu.jpg">
+                <img src="minions.jpg">
+            </div>
+        </div>
+
+        <div id="english">
+            <h2>English</h2>
+
+            <div class="img-row">
+                <img src="good dr.png">
+                <img src="la.png">
+                <img src="stranger.png">
+                <img src="enola.png">
+                <img src="wednesday.png">
+            </div>
+        </div>
+
+        <div id="hindi">
+            <h2>Hindi</h2>
+
+            <div class="img-row">
+                <img src="soty.png">
+                <img src="dhoom.png">
+            </div>
+        </div>
+
+        <div id="telugu">
+            <h2>Telugu</h2>
+
+            <div class="img-row">
+                <img src="F3.png">
+                <img src="oh.png">
+                <img src="raju.png">
+            </div>
+        </div>
+
+        <div id="korean">
+            <h2>Korean</h2>
+
+            <div class="img-row">
+                <img src="dr.png">
+                <img src="runner.png">
+                <img src="queen.png">
+                <img src="star.png">
+                <img src="you.png">
+            </div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>
